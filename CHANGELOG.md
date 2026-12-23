@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - currently checked out git branch to terminal prompt
+- helper tool for dealing with applications in quarantine
 
 ## [1.1.0] - 2026-04-10
 
