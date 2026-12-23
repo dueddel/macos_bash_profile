@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- currently checked out git branch to terminal prompt
+
 ## [1.1.0] - 2026-04-10
 
 ### Added
